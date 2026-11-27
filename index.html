@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bahl AI Studios | Custom AI Systems</title>
+  <meta name="description" content="Bahl AI Studios designs and builds custom AI automations, AI systems, AI agents, websites and portfolios.">
+  <link rel="icon" href="logo.jpeg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+
+  <!-- Styling file (added in the next step) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU BAR ===== -->
+  <header class="topbar">
+    <a href="#top" class="brand">
+      <img src="logo.jpeg" alt="Bahl AI Studios logo">
+      <span>Bahl AI Studios</span>
+    </a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#process">How It Works</a>
+    </nav>
+    <a href="#contact" class="btn btn-solid btn-small">Start a Project</a>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="top">
+      <div class="hero-grid"></div>
+
+      <!-- Glowing compass arc -->
+      <svg class="hero-arc" viewBox="0 0 1000 1000" aria-hidden="true">
+        <defs>
+          <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="22"/>
+          </filter>
+        </defs>
+        <circle cx="500" cy="500" r="400" class="arc-glow" filter="url(#glow)"/>
+        <circle cx="500" cy="500" r="400" class="arc-line"/>
+        <circle cx="500" cy="500" r="330" class="arc-thin"/>
+        <line x1="40" y1="500" x2="960" y2="500" class="arc-cross"/>
+        <line x1="500" y1="40" x2="500" y2="960" class="arc-cross"/>
+        <line x1="100" y1="475" x2="100" y2="525" class="arc-tick"/>
+        <line x1="900" y1="475" x2="900" y2="525" class="arc-tick"/>
+        <line x1="475" y1="100" x2="525" y2="100" class="arc-tick"/>
+        <line x1="475" y1="900" x2="525" y2="900" class="arc-tick"/>
+      </svg>
+
+      <div class="hero-content">
+        <h1 class="hero-title">BAHL AI STUDIOS</h1>
+        <p class="hero-tagline">Custom AI Systems, Designed and Built.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-solid">Start a Project</a>
+          <a href="#work" class="btn btn-outline">See Our Work</a>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== BLUEPRINT + COINS (built in later steps) ===== -->
+    <section class="blueprint-scene" id="blueprint">
+      <p class="placeholder">Blueprint and coins coming soon</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
