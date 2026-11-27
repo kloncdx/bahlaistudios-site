@@ -74,10 +74,24 @@
 
     <!-- ===== BLUEPRINT + COINS (built in later steps) ===== -->
     <section class="blueprint-scene" id="blueprint">
-      <p class="placeholder">Blueprint and coins coming soon</p>
+      <div class="blueprint-sticky">
+        <canvas id="blueprint-canvas"></canvas>
+                <canvas id="paper-frames"></canvas>
+      </div>
     </section>
 
   </main>
+
+  <!-- 3D blueprint scene -->
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
 
 </body>
 </html>
